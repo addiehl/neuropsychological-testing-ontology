@@ -24,8 +24,20 @@ export_formats:
   - obo
   - json
 import_group:
+  use_base_merging: true
   products:
+    - id: bfo
+    - id: ro
+      use_base: true
+    - id: iao
     - id: obi
+      use_base: true
+    - id: pato
+      use_base: true
+    - id: go
+      use_base: true
+    - id: omo
+      module_type: mirror
 components:
   products:
     - filename: npt-adni.owl

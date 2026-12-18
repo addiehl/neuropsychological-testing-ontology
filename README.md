@@ -27,7 +27,7 @@ This repository is managed with the [Ontology Development Kit](https://github.co
 
 - Edit file: [src/ontology/npt-edit.ofn](src/ontology/npt-edit.ofn) (OWL functional syntax; open it in Protégé).
 - ADNI-specific terms (`NPT_ADNI_` IDs): component [src/ontology/components/npt-adni.owl](src/ontology/components/npt-adni.owl), imported by the edit file and merged into every release.
-- External terms (OBI, and the BFO, IAO, RO, GO and PATO terms that OBI brings in) come from the extracted module [src/ontology/imports/obi_import.owl](src/ontology/imports/obi_import.owl). Add terms to [src/ontology/imports/obi_terms.txt](src/ontology/imports/obi_terms.txt) and refresh the import.
+- External terms come from a single module, [src/ontology/imports/merged_import.owl](src/ontology/imports/merged_import.owl), extracted from BFO, RO, IAO, OBI, PATO, GO and OMO. To import a term that NPT doesn't reference yet, add it to the matching `src/ontology/imports/<source>_terms.txt` and refresh the imports.
 - New NPT IDs: see the ranges in [src/ontology/npt-idranges.owl](src/ontology/npt-idranges.owl). IDs below `NPT_0100000` are legacy terms.
 - Project configuration: [src/ontology/npt-odk.yaml](src/ontology/npt-odk.yaml).
 
