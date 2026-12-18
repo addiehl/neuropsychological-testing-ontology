@@ -10,7 +10,7 @@
 # More information: https://github.com/INCATools/ontology-development-kit/
 
 # Fingerprint of the configuration file when this Makefile was last generated
-CONFIG_HASH=                7434dce58f3223f60813606d28cc7fdd52f30fe1694ca27f4d4959792fe12269
+CONFIG_HASH=                1f8ec015fd379856f0c545687d2ca6b797011f4a3075eea82d3240efae368ec2
 
 
 # ----------------------------------------

@@ -43,5 +43,7 @@ components:
     - filename: npt-adni.owl
 ci:
   - github_actions
+workflows:
+  - qc
 documentation:
   documentation_system: mkdocs
