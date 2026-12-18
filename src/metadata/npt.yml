@@ -4,17 +4,18 @@ idspace: NPT
 base_url: /obo/npt
 
 products:
-- npt.owl: https://raw.githubusercontent.com/addiehl/neuropsychological-testing-ontology/master/npt.owl
-- npt.obo: https://raw.githubusercontent.com/addiehl/neuropsychological-testing-ontology/master/npt.obo
+- npt.owl: https://github.com/addiehl/neuropsychological-testing-ontology/releases/latest/download/npt.owl
+- npt.obo: https://github.com/addiehl/neuropsychological-testing-ontology/releases/latest/download/npt.obo
+- npt.json: https://github.com/addiehl/neuropsychological-testing-ontology/releases/latest/download/npt.json
 
 term_browser: ontobee
 example_terms:
-- NPT_0000000
+- NPT_0016000
 
 entries:
 
 - prefix: /releases/
-  replacement: https://raw.githubusercontent.com/addiehl/neuropsychological-testing-ontology/v
+  replacement: https://github.com/addiehl/neuropsychological-testing-ontology/releases/download/v
 
 - prefix: /tracker/
   replacement: https://github.com/addiehl/neuropsychological-testing-ontology/issues

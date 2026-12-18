@@ -41,4 +41,4 @@ sh run.sh make prepare_release       # build npt.owl, npt-base, npt-full, npt-si
 
 See [src/ontology/README-editors.md](src/ontology/README-editors.md) and the [ODK workflow docs](docs/odk-workflows/index.md) for details.
 
-The ontology IRI is now `http://purl.obolibrary.org/obo/npt.owl` (previously `.../NPT.owl`); term IRIs are unchanged. The last pre-ODK versions were NPT 1.7.7 and NPT_ADNI 0.1.0 (27 May 2021); releases are now versioned by date.
+The ontology IRI is now `http://purl.obolibrary.org/obo/npt.owl` (previously `.../NPT.owl`). Term IRIs are unchanged except for 56 classes in the "conclusion based on data about … function" hierarchy: their malformed IRIs `http://purl.obolibrary.org/obo/NPT.owl/ND_00220NN` were replaced by `NPT_01000NN` (same last two digits, for example `ND_0022001` → `NPT_0100001`), and each renamed class has an editor note giving its old IRI. The full old-to-new list is in the SSSOM mapping file [src/mappings/npt-renamed-iris.sssom.tsv](src/mappings/npt-renamed-iris.sssom.tsv). The last pre-ODK versions were NPT 1.7.7 and NPT_ADNI 0.1.0 (27 May 2021); releases are now versioned by date.
