@@ -1,0 +1,35 @@
+id: npt
+title: "NeuroPsychological Testing Ontology"
+github_org: addiehl
+repo: neuropsychological-testing-ontology
+git_main_branch: master
+license: https://creativecommons.org/licenses/by/4.0/
+description: >-
+  The NeuroPsychological Testing Ontology is designed to represent cognitive
+  tests, data gathered via the administration of these tests, and conclusions
+  based on this test data.
+uribase: http://purl.obolibrary.org/obo
+edit_format: ofn
+namespaces:
+  - http://purl.obolibrary.org/obo/NPT_
+  - http://purl.obolibrary.org/obo/NPT_ADNI_
+robot_java_args: '-Xmx8G'
+release_artefacts:
+  - base
+  - full
+  - simple
+primary_release: full
+export_formats:
+  - owl
+  - obo
+  - json
+import_group:
+  products:
+    - id: obi
+components:
+  products:
+    - filename: npt-adni.owl
+ci:
+  - github_actions
+documentation:
+  documentation_system: mkdocs

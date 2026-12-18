@@ -1,3 +1,5 @@
+![Build Status](https://github.com/addiehl/neuropsychological-testing-ontology/actions/workflows/qc.yml/badge.svg)
+
 # The NeuroPsychological Testing Ontology
 
 The NeuroPsychological Testing Ontology (NPT) represents standardized neuropsychological assessments, such as those used by the [Alzheimer's Disease Neuroimaging Initiative](http://adni.loni.usc.edu/data-samples/adni-data-inventory/) (ADNI). NPT provides a set of classes for the annotation of neuropsychological testing data and is designed to enable integration of results from a variety of neuropsychological tests by representing the tests in greater granularity and connecting each sub-assay to the cognitive function(s) it measures. In this way, relevant data from multiple tests -- whether from entire tests, test sub-sections, or individual test components -- can be readily aggregated and studied.
@@ -18,3 +20,25 @@ Future work will expand its coverage to include additional tests, such as:
 NPT is being developed in accordance with the [OBO Foundry principles](http://www.obofoundry.org/principles/fp-000-summary.html). It extends the [Ontology for Biomedical Investigations](http://obi-ontology.org/) (OBI), which utilizes the [Information Artifact Ontology](https://github.com/information-artifact-ontology/IAO/) (IAO) and the [Basic Formal Ontology](http://basic-formal-ontology.org/) (BFO). NPT is a corollary project of the [Neurological Disease Ontology](https://github.com/addiehl/neurological-disease-ontology) (ND).
 
 For more information about NPT, the paper [“Ontologies for the Study of Neurological Diseases”](https://github.com/addiehl/neurological-disease-ontology/blob/master/docs/ICBO2012_Paper.pdf) discusses both NPT and ND. It was presented at the workshop “Towards an Ontology of Mental Functioning” on July 22 during the ICBO 2012: 3rd International Conference on Biomedical Ontology in Graz, Austria. The slides from this presentation are available [here](https://github.com/addiehl/neurological-disease-ontology/blob/master/docs/ND_NPT_ICBO2012.pptx).
+
+## Repository layout and editing
+
+This repository is managed with the [Ontology Development Kit](https://github.com/INCATools/ontology-development-kit) (ODK) and [ROBOT](http://robot.obolibrary.org/).
+
+- Edit file: [src/ontology/npt-edit.ofn](src/ontology/npt-edit.ofn) (OWL functional syntax; open it in Protégé).
+- ADNI-specific terms (`NPT_ADNI_` IDs): component [src/ontology/components/npt-adni.owl](src/ontology/components/npt-adni.owl), imported by the edit file and merged into every release.
+- External terms (OBI, and the BFO, IAO, RO, GO and PATO terms that OBI brings in) come from the extracted module [src/ontology/imports/obi_import.owl](src/ontology/imports/obi_import.owl). Add terms to [src/ontology/imports/obi_terms.txt](src/ontology/imports/obi_terms.txt) and refresh the import.
+- New NPT IDs: see the ranges in [src/ontology/npt-idranges.owl](src/ontology/npt-idranges.owl). IDs below `NPT_0100000` are legacy terms.
+- Project configuration: [src/ontology/npt-odk.yaml](src/ontology/npt-odk.yaml).
+
+Common commands (run from `src/ontology`, with Docker running):
+
+```sh
+sh run.sh make test                  # QC: reasoning, SPARQL checks, ROBOT report, OWL 2 DL profile
+sh run.sh make refresh-imports       # re-extract the OBI module from the current OBI release
+sh run.sh make prepare_release       # build npt.owl, npt-base, npt-full, npt-simple (OWL, OBO, JSON)
+```
+
+See [src/ontology/README-editors.md](src/ontology/README-editors.md) and the [ODK workflow docs](docs/odk-workflows/index.md) for details.
+
+The ontology IRI is now `http://purl.obolibrary.org/obo/npt.owl` (previously `.../NPT.owl`); term IRIs are unchanged. The last pre-ODK versions were NPT 1.7.7 and NPT_ADNI 0.1.0 (27 May 2021); releases are now versioned by date.

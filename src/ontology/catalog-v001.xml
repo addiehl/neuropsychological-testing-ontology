@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+  <group id="odk-managed-catalog" prefer="public">
+    <uri name="http://purl.obolibrary.org/obo/npt/imports/obi_import.owl" uri="imports/obi_import.owl"/>
+    <uri name="http://purl.obolibrary.org/obo/npt/components/npt-adni.owl" uri="components/npt-adni.owl"/>
+  </group>
+</catalog>

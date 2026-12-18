@@ -1,0 +1,27 @@
+# PURL configuration for http://purl.obolibrary.org/obo/npt
+
+idspace: NPT
+base_url: /obo/npt
+
+products:
+- npt.owl: https://raw.githubusercontent.com/addiehl/neuropsychological-testing-ontology/master/npt.owl
+- npt.obo: https://raw.githubusercontent.com/addiehl/neuropsychological-testing-ontology/master/npt.obo
+
+term_browser: ontobee
+example_terms:
+- NPT_0000000
+
+entries:
+
+- prefix: /releases/
+  replacement: https://raw.githubusercontent.com/addiehl/neuropsychological-testing-ontology/v
+
+- prefix: /tracker/
+  replacement: https://github.com/addiehl/neuropsychological-testing-ontology/issues
+
+- prefix: /about/
+  replacement: http://www.ontobee.org/ontology/NPT?iri=http://purl.obolibrary.org/obo/
+
+## generic fall-through, serve direct from github by default
+- prefix: /
+  replacement: https://raw.githubusercontent.com/addiehl/neuropsychological-testing-ontology/master/
