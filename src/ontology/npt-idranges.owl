@@ -36,7 +36,7 @@ Datatype: idrange:1
         allocatedto: "Patrick Lloyd Ray"
     
     EquivalentTo: 
-        xsd:integer[>= 100000 , <= 199999]
+        xsd:integer[>= 100100 , <= 199999]
 
     
 Datatype: idrange:2

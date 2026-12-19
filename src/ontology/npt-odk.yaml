@@ -25,11 +25,23 @@ export_formats:
   - json
 import_group:
   use_base_merging: true
+  annotation_properties:
+    - rdfs:label
+    - IAO:0000115
+    - OMO:0002000
+    - oboInOwl:hasDbXref
+    - IAO:0010000
   products:
     - id: bfo
+      make_base: true
+      base_iris:
+        - http://purl.obolibrary.org/obo/BFO_
     - id: ro
       use_base: true
     - id: iao
+      make_base: true
+      base_iris:
+        - http://purl.obolibrary.org/obo/IAO_
     - id: obi
       use_base: true
     - id: pato
@@ -37,7 +49,6 @@ import_group:
     - id: go
       use_base: true
     - id: omo
-      module_type: mirror
 components:
   products:
     - filename: npt-adni.owl
@@ -47,3 +58,25 @@ workflows:
   - qc
 documentation:
   documentation_system: mkdocs
+robot_report:
+  use_base_iris: true
+  use_labels: true
+  ensure_owl2dl_profile: true
+  report_on:
+    - edit
+  sparql_test_on:
+    - edit
+  custom_sparql_exports:
+    - basic-report
+    - class-count-by-prefix
+    - edges
+    - xrefs
+    - obsoletes
+    - synonyms
+  custom_sparql_checks:
+    - owldef-self-reference
+    - iri-range
+    - label-with-iri
+    - multiple-replaced_by
+    - dc-properties
+    - npt-iri

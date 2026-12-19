@@ -1,0 +1,17 @@
+# Entities described in NPT (label, definition, parent class or
+# equivalence) must use an NPT or NPT_ADNI IRI with a 7-digit ID.
+# Catches terms created with a default Protege IRI such as
+# http://purl.obolibrary.org/obo/npt.owl#Foo or .../NPT.owl/ND_0022001,
+# which would otherwise be silently dropped from npt-base and npt-simple.
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX IAO: <http://purl.obolibrary.org/obo/IAO_>
+
+SELECT DISTINCT ?entity ?property ?value WHERE {
+  VALUES ?property { rdfs:label IAO:0000115 rdfs:subClassOf owl:equivalentClass rdfs:subPropertyOf }
+  ?entity ?property ?value .
+  FILTER(isIRI(?entity))
+  FILTER NOT EXISTS { ?entity a owl:Ontology }
+  FILTER(!REGEX(STR(?entity), "^http://purl[.]obolibrary[.]org/obo/NPT_(ADNI_)?[0-9]{7}$"))
+}
+ORDER BY ?entity
