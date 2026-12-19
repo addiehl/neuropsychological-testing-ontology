@@ -1,0 +1,82 @@
+id: npt
+title: "NeuroPsychological Testing Ontology"
+github_org: addiehl
+repo: neuropsychological-testing-ontology
+git_main_branch: master
+license: https://creativecommons.org/licenses/by/4.0/
+description: >-
+  The NeuroPsychological Testing Ontology is designed to represent cognitive
+  tests, data gathered via the administration of these tests, and conclusions
+  based on this test data.
+uribase: http://purl.obolibrary.org/obo
+edit_format: ofn
+namespaces:
+  - http://purl.obolibrary.org/obo/NPT_
+  - http://purl.obolibrary.org/obo/NPT_ADNI_
+robot_java_args: '-Xmx8G'
+release_artefacts:
+  - base
+  - full
+  - simple
+primary_release: full
+export_formats:
+  - owl
+  - obo
+  - json
+import_group:
+  use_base_merging: true
+  annotation_properties:
+    - rdfs:label
+    - IAO:0000115
+    - OMO:0002000
+    - oboInOwl:hasDbXref
+    - IAO:0010000
+  products:
+    - id: bfo
+      make_base: true
+      base_iris:
+        - http://purl.obolibrary.org/obo/BFO_
+    - id: ro
+      use_base: true
+    - id: iao
+      make_base: true
+      base_iris:
+        - http://purl.obolibrary.org/obo/IAO_
+    - id: obi
+      use_base: true
+    - id: pato
+      use_base: true
+    - id: go
+      use_base: true
+    - id: omo
+components:
+  products:
+    - filename: npt-adni.owl
+ci:
+  - github_actions
+workflows:
+  - qc
+documentation:
+  documentation_system: mkdocs
+robot_report:
+  use_base_iris: true
+  use_labels: true
+  ensure_owl2dl_profile: true
+  report_on:
+    - edit
+  sparql_test_on:
+    - edit
+  custom_sparql_exports:
+    - basic-report
+    - class-count-by-prefix
+    - edges
+    - xrefs
+    - obsoletes
+    - synonyms
+  custom_sparql_checks:
+    - owldef-self-reference
+    - iri-range
+    - label-with-iri
+    - multiple-replaced_by
+    - dc-properties
+    - npt-iri

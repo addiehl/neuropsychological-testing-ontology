@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
-<rdf:RDF xmlns="http://purl.obolibrary.org/obo/NPT_ADNI.owl#"
-     xml:base="http://purl.obolibrary.org/obo/NPT_ADNI.owl"
+<rdf:RDF xmlns="http://purl.obolibrary.org/obo/npt/components/npt-adni.owl#"
+     xml:base="http://purl.obolibrary.org/obo/npt/components/npt-adni.owl"
      xmlns:dc="http://purl.org/dc/elements/1.1/"
      xmlns:obo="http://purl.obolibrary.org/obo/"
      xmlns:owl="http://www.w3.org/2002/07/owl#"
@@ -12,19 +12,92 @@
      xmlns:terms="http://purl.org/dc/terms/"
      xmlns:protege="http://protege.stanford.edu/plugins/owl/protege#"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
-    <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/NPT_ADNI.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/NPT/2021-05-27/NPT_ADNI.owl"/>
-        <owl:imports rdf:resource="http://purl.obolibrary.org/obo/NPT.owl"/>
+    <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/npt/components/npt-adni.owl">
         <obo:IAO_0000118 xml:lang="en">NPT ADNI</obo:IAO_0000118>
-        <dc:contributor xml:lang="en">Alexander D. Diehl</dc:contributor>
-        <dc:contributor xml:lang="en">Alexander P. Cox</dc:contributor>
-        <dc:contributor xml:lang="en">Mark Jensen</dc:contributor>
-        <dc:description xml:lang="en">The NeuroPsychological Testing Ontology for Alzheimers Disease Neuroimaging Initiative Data is designed to extend NPT to represent ADNI-specific cognitive tests and associated data.</dc:description>
-        <terms:license>http://creativecommons.org/licenses/by/4.0/</terms:license>
+        <terms:contributor xml:lang="en">Alexander D. Diehl</terms:contributor>
+        <terms:contributor xml:lang="en">Alexander P. Cox</terms:contributor>
+        <terms:contributor xml:lang="en">Mark Jensen</terms:contributor>
+        <terms:description xml:lang="en">The NeuroPsychological Testing Ontology for Alzheimers Disease Neuroimaging Initiative Data is designed to extend NPT to represent ADNI-specific cognitive tests and associated data.</terms:description>
+        <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+        <terms:title xml:lang="en">NeuroPsychological Testing Ontology for Alzheimers Disease Neuroimaging Initiative Data</terms:title>
         <rdfs:label xml:lang="en">NeuroPsychological Testing Ontology for Alzheimers Disease Neuroimaging Initiative Data</rdfs:label>
-        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">May 27, 2021</owl:versionInfo>
-        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Version 0.1.0</owl:versionInfo>
     </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000114 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000114"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000115 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000115"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000117 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000117"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000118 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000118"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/contributor -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/contributor"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/OBI_0000299 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/OBI_0000299"/>
     
 
 
@@ -36,6 +109,18 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NPT_0010002 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NPT_0010002"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NPT_0011072 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NPT_0011072"/>
     
 
 
@@ -560,5 +645,5 @@
 
 
 
-<!-- Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi -->
+<!-- Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi -->
 

@@ -1,0 +1,69 @@
+#curie_map:
+#  IAO: http://purl.obolibrary.org/obo/IAO_
+#  NPT: http://purl.obolibrary.org/obo/NPT_
+#  NPTMALFORMED: http://purl.obolibrary.org/obo/NPT.owl/ND_
+#  semapv: https://w3id.org/semapv/vocab/
+#mapping_set_id: http://purl.obolibrary.org/obo/npt/mappings/npt-renamed-iris.sssom.tsv
+#mapping_set_title: NPT classes renamed from malformed IRIs
+#mapping_set_description: "56 classes in the 'conclusion based on data about ... function' hierarchy had malformed IRIs of the form http://purl.obolibrary.org/obo/NPT.owl/ND_00220NN (NPT 1.7.3 to 1.7.7). They were renamed to NPT_01000NN during the ODK conversion. Labels, definitions and axioms are unchanged."
+#license: https://creativecommons.org/licenses/by/4.0/
+#mapping_date: 2026-12-18
+#subject_source: http://purl.obolibrary.org/obo/NPT.owl
+#object_source: http://purl.obolibrary.org/obo/npt.owl
+subject_id	subject_label	predicate_id	object_id	object_label	mapping_justification
+NPTMALFORMED:0022001	conclusion based on data about bodily function	IAO:0100001	NPT:0100001	conclusion based on data about bodily function	semapv:ManualMappingCuration
+NPTMALFORMED:0022002	conclusion based on data about mental function	IAO:0100001	NPT:0100002	conclusion based on data about mental function	semapv:ManualMappingCuration
+NPTMALFORMED:0022003	conclusion based on data about cognitive function	IAO:0100001	NPT:0100003	conclusion based on data about cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022004	conclusion based on data about forgetting cognitive function	IAO:0100001	NPT:0100004	conclusion based on data about forgetting cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022005	conclusion based on data about visual/spatial cognitive function	IAO:0100001	NPT:0100005	conclusion based on data about visual/spatial cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022006	conclusion based on data about cognitive orientation function	IAO:0100001	NPT:0100006	conclusion based on data about cognitive orientation function	semapv:ManualMappingCuration
+NPTMALFORMED:0022007	conclusion based on data about temporal cognitive orientation function	IAO:0100001	NPT:0100007	conclusion based on data about temporal cognitive orientation function	semapv:ManualMappingCuration
+NPTMALFORMED:0022008	conclusion based on data about spatial cognitive orientation function	IAO:0100001	NPT:0100008	conclusion based on data about spatial cognitive orientation function	semapv:ManualMappingCuration
+NPTMALFORMED:0022009	conclusion based on data about personal cognitive orientation function	IAO:0100001	NPT:0100009	conclusion based on data about personal cognitive orientation function	semapv:ManualMappingCuration
+NPTMALFORMED:0022010	conclusion based on data about receptive cognitive function	IAO:0100001	NPT:0100010	conclusion based on data about receptive cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022011	conclusion based on data about sensory reception cognitive function	IAO:0100001	NPT:0100011	conclusion based on data about sensory reception cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022012	conclusion based on data about perception cognitive function	IAO:0100001	NPT:0100012	conclusion based on data about perception cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022013	conclusion based on data about memory/learning cognitive function	IAO:0100001	NPT:0100013	conclusion based on data about memory/learning cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022014	conclusion based on data about declarative memory cognitive function	IAO:0100001	NPT:0100014	conclusion based on data about declarative memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022015	conclusion based on data about registration memory cognitive function	IAO:0100001	NPT:0100015	conclusion based on data about registration memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022016	conclusion based on data about short term memory cognitive function	IAO:0100001	NPT:0100016	conclusion based on data about short term memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022017	conclusion based on data about immediate memory cognitive function	IAO:0100001	NPT:0100017	conclusion based on data about immediate memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022018	conclusion based on data about rehearsal memory cognitive function	IAO:0100001	NPT:0100018	conclusion based on data about rehearsal memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022019	conclusion based on data about medium term memory cognitive function	IAO:0100001	NPT:0100019	conclusion based on data about medium term memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022020	conclusion based on data about long term memory cognitive function	IAO:0100001	NPT:0100020	conclusion based on data about long term memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022021	conclusion based on data about incidental learning cognitive function	IAO:0100001	NPT:0100021	conclusion based on data about incidental learning cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022022	conclusion based on data about autobiographical memory cognitive function	IAO:0100001	NPT:0100022	conclusion based on data about autobiographical memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022023	conclusion based on data about recent autobiographical memory cognitive function	IAO:0100001	NPT:0100023	conclusion based on data about recent autobiographical memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022024	conclusion based on data about remote autobiographical memory cognitive function	IAO:0100001	NPT:0100024	conclusion based on data about remote autobiographical memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022025	conclusion based on data about remembering cognitive function	IAO:0100001	NPT:0100025	conclusion based on data about remembering cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022026	conclusion based on data about recall memory cognitive function	IAO:0100001	NPT:0100026	conclusion based on data about recall memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022027	conclusion based on data about recognition memory cognitive function	IAO:0100001	NPT:0100027	conclusion based on data about recognition memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022028	conclusion based on data about material specific memory cognitive function	IAO:0100001	NPT:0100028	conclusion based on data about material specific memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022029	conclusion based on data about verbal memory cognitive function	IAO:0100001	NPT:0100029	conclusion based on data about verbal memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022030	conclusion based on data about nonverbal memory cognitive function	IAO:0100001	NPT:0100030	conclusion based on data about nonverbal memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022031	conclusion based on data about motor skill learning cognitive function	IAO:0100001	NPT:0100031	conclusion based on data about motor skill learning cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022032	conclusion based on data about modality specific memory cognitive function	IAO:0100001	NPT:0100032	conclusion based on data about modality specific memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022033	conclusion based on data about episodic memory cognitive function	IAO:0100001	NPT:0100033	conclusion based on data about episodic memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022034	conclusion based on data about semantic memory cognitive function	IAO:0100001	NPT:0100034	conclusion based on data about semantic memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022035	conclusion based on data about automatic memory cognitive function	IAO:0100001	NPT:0100035	conclusion based on data about automatic memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022036	conclusion based on data about effortful memory cognitive function	IAO:0100001	NPT:0100036	conclusion based on data about effortful memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022037	conclusion based on data about source memory cognitive function	IAO:0100001	NPT:0100037	conclusion based on data about source memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022038	conclusion based on data about prospective memory cognitive function	IAO:0100001	NPT:0100038	conclusion based on data about prospective memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022039	conclusion based on data about nondeclarative memory cognitive function	IAO:0100001	NPT:0100039	conclusion based on data about nondeclarative memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022040	conclusion based on data about procedural memory cognitive function	IAO:0100001	NPT:0100040	conclusion based on data about procedural memory cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022041	conclusion based on data about priming cognitive function	IAO:0100001	NPT:0100041	conclusion based on data about priming cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022042	conclusion based on data about classical conditioning cognitive function	IAO:0100001	NPT:0100042	conclusion based on data about classical conditioning cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022043	conclusion based on data about executive cognitive function	IAO:0100001	NPT:0100043	conclusion based on data about executive cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022044	conclusion based on data about expressive cognitive function	IAO:0100001	NPT:0100044	conclusion based on data about expressive cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022045	conclusion based on data about linguistic cognitive function	IAO:0100001	NPT:0100045	conclusion based on data about linguistic cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022046	conclusion based on data about naming cognitive function	IAO:0100001	NPT:0100046	conclusion based on data about naming cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022047	conclusion based on data about word generation cognitive function	IAO:0100001	NPT:0100047	conclusion based on data about word generation cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022048	conclusion based on data about linguistic category fluency cognitive function	IAO:0100001	NPT:0100048	conclusion based on data about linguistic category fluency cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022049	conclusion based on data about linguistic letter fluency cognitive function	IAO:0100001	NPT:0100049	conclusion based on data about linguistic letter fluency cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022050	conclusion based on data about language repetition cognitive function	IAO:0100001	NPT:0100050	conclusion based on data about language repetition cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022051	conclusion based on data about speech production cognitive function	IAO:0100001	NPT:0100051	conclusion based on data about speech production cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022052	conclusion based on data about language comprehension cognitive function	IAO:0100001	NPT:0100052	conclusion based on data about language comprehension cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022053	conclusion based on data about reading cognitive function	IAO:0100001	NPT:0100053	conclusion based on data about reading cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022054	conclusion based on data about writing cognitive function	IAO:0100001	NPT:0100054	conclusion based on data about writing cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022055	conclusion based on data about attention cognitive function	IAO:0100001	NPT:0100055	conclusion based on data about attention cognitive function	semapv:ManualMappingCuration
+NPTMALFORMED:0022056	conclusion based on data about emotional function	IAO:0100001	NPT:0100056	conclusion based on data about emotional function	semapv:ManualMappingCuration

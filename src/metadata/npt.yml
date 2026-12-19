@@ -1,0 +1,60 @@
+# PURL configuration for http://purl.obolibrary.org/obo/npt
+
+idspace: NPT
+base_url: /obo/npt
+
+products:
+- npt.owl: https://github.com/addiehl/neuropsychological-testing-ontology/releases/latest/download/npt.owl
+- npt.obo: https://github.com/addiehl/neuropsychological-testing-ontology/releases/latest/download/npt.obo
+- npt.json: https://github.com/addiehl/neuropsychological-testing-ontology/releases/latest/download/npt.json
+
+term_browser: ontobee
+example_terms:
+- NPT_0016000
+
+entries:
+
+## release variants (published as GitHub release assets)
+- exact: /npt-base.owl
+  replacement: https://github.com/addiehl/neuropsychological-testing-ontology/releases/latest/download/npt-base.owl
+
+- exact: /npt-base.obo
+  replacement: https://github.com/addiehl/neuropsychological-testing-ontology/releases/latest/download/npt-base.obo
+
+- exact: /npt-base.json
+  replacement: https://github.com/addiehl/neuropsychological-testing-ontology/releases/latest/download/npt-base.json
+
+- exact: /npt-full.owl
+  replacement: https://github.com/addiehl/neuropsychological-testing-ontology/releases/latest/download/npt-full.owl
+
+- exact: /npt-full.obo
+  replacement: https://github.com/addiehl/neuropsychological-testing-ontology/releases/latest/download/npt-full.obo
+
+- exact: /npt-full.json
+  replacement: https://github.com/addiehl/neuropsychological-testing-ontology/releases/latest/download/npt-full.json
+
+- exact: /npt-simple.owl
+  replacement: https://github.com/addiehl/neuropsychological-testing-ontology/releases/latest/download/npt-simple.owl
+
+- exact: /npt-simple.obo
+  replacement: https://github.com/addiehl/neuropsychological-testing-ontology/releases/latest/download/npt-simple.obo
+
+- exact: /npt-simple.json
+  replacement: https://github.com/addiehl/neuropsychological-testing-ontology/releases/latest/download/npt-simple.json
+
+## mapping files, served from the repository
+- prefix: /mappings/
+  replacement: https://raw.githubusercontent.com/addiehl/neuropsychological-testing-ontology/master/src/mappings/
+
+- prefix: /releases/
+  replacement: https://github.com/addiehl/neuropsychological-testing-ontology/releases/download/v
+
+- prefix: /tracker/
+  replacement: https://github.com/addiehl/neuropsychological-testing-ontology/issues
+
+- prefix: /about/
+  replacement: http://www.ontobee.org/ontology/NPT?iri=http://purl.obolibrary.org/obo/
+
+## generic fall-through, serve direct from github by default
+- prefix: /
+  replacement: https://raw.githubusercontent.com/addiehl/neuropsychological-testing-ontology/master/
